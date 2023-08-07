@@ -2,15 +2,6 @@
 
 The Greed configuration is a TOML (Tom's Obvious, Minimal Language) file that allows you to customize how the Greed price-watching tool behaves. This document provides an overview of the available configuration options and how to use them effectively.
 
-- [Config Structure](#config-structure)
-- [Sites Configuration](#sites-configuration)
-- [Notifiers](#notifiers)
-- [Rules](#rules)
-- [Transformers](#transformers)
-- [Selenium Configuration](#selenium-configuration)
-- [Ntfy Configuration](#ntfy-configuration)
-- [Reading the Configuration](#reading-the-configuration)
-
 ## Config Structure
 
 The main configuration file consists of the following sections:
