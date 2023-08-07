@@ -1,4 +1,4 @@
-The Greed configuration is a TOML (Tom's Obvious, Minimal Language) file that allows you to customize how the Greed price-watching tool behaves. This document provides an overview of the available configuration options and how to use them effectively.
+The Greed configuration is a TOML (Tom's Obvious, Minimal Language) file that allows you to customize how the Greed price-watching tool behaves. This document provides an overview of the available configuration options and how to use them effectively. Take a look at the example file as well [`greed.sample.toml`](https://github.com/Chronophylos/greed/greed.sample.toml)
 
 ## Config Structure
 
